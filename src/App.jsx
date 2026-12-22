@@ -15,8 +15,8 @@ function App({ authenticated }) {
         <img src="/Joy Tailors Logo.png" alt="Joy Tailors Logo" className="logo"
 />
         <marquee behavior="scroll"  direction="left" className="mar">
-  Round neck blouse, Boat neck blouse, high neck blouse, puff sleeve blouse,
-   bridal blouse, Daily wear blouse, Party wear blouse, Reception blouse, Hand embroidery blouse, Zardosi work blouse
+  Round neck blouse, Boat neck blouse, High neck blouse, Puff sleeve blouse,
+   Bridal blouse, Daily wear blouse, Party wear blouse, Reception blouse, Hand embroidery blouse, Zardosi work blouse
 </marquee>
         <h1 className="h1">Welcome to Joy Tailors</h1>
         {authenticated ? (
