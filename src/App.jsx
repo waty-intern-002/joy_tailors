@@ -29,7 +29,7 @@ function App({ authenticated }) {
         ) : ( 
           <>
             <button onClick={handleLogin}>
-              Login 
+              Sign In 
             </button>
           </>
         )}
