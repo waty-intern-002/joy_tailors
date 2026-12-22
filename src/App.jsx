@@ -23,7 +23,7 @@ function App({ authenticated }) {
           <>
             <p>You are successfully logged in bro</p>
             <button onClick={handleLogout}>
-              Sign out
+              Log out
             </button>
           </>
         ) : ( 
