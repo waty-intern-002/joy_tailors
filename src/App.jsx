@@ -21,7 +21,7 @@ function App({ authenticated }) {
         <h1 className="h1">Welcome to Joy Tailors</h1>
         {authenticated ? (
           <>
-            <p>You are successfully logged in bro</p>
+            <p>You are successfully logged in</p>
             <button onClick={handleLogout}>
               Sign out
             </button>
